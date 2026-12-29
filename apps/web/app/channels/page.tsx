@@ -9,7 +9,7 @@ type Props = { searchParams: Promise<{ q?: string | string[]; limit?: string | s
 
 export const generateMetadata = async ({ searchParams }: Props): Promise<Metadata> => ({
   title: "Канали з рекапом",
-  description: "Знайди Telegram-канал, для якого вже зібрали підсумки року.",
+  description: "Подивись, як минув рік у різних Telegram-каналах: перегляди, реакції, найкращі пости.",
   alternates: { canonical: PATHS.channels },
   ...((await searchParams).q && { robots: { index: false } }),
 })
