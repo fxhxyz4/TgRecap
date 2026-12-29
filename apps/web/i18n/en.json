@@ -1,0 +1,283 @@
+{
+  "nav": {
+    "label": "Site sections",
+    "how": "How it works",
+    "inside": "What’s inside",
+    "faq": "Questions",
+    "channel": "Project channel",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "channels": "Channels"
+  },
+  "prefs": {
+    "language": "Language",
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "hero": {
+    "title": "How was your channel’s year?",
+    "lead": "Enter the @username of a public channel. We’ll count its posts, views and reactions, and show what landed best.",
+    "inputLabel": "Channel username",
+    "submit": "Build recap",
+    "note": "No Telegram login, no subscriptions"
+  },
+  "progress": {
+    "title": "Building @{username}",
+    "queued": "Waiting in the queue",
+    "hint": "We read the history from newest posts to oldest. Keep this page open.",
+    "place": "Place in line: {position}. About {minutes} min",
+    "queuedHint": "You can close this page: the recap will finish on its own. Come back later and enter the channel again."
+  },
+  "steps": {
+    "starting": "Starting",
+    "findingChannel": "Looking for the channel",
+    "collecting": "Posts collected: {count}",
+    "floodWait": "Telegram asked us to wait, seconds: {seconds}",
+    "metrics": "Adding it all up",
+    "analyzing": "AI is reading the posts",
+    "media": "Downloading images",
+    "done": "Done"
+  },
+  "errors": {
+    "badRequest": "We couldn’t read that request. Refresh the page and try again.",
+    "usernameRequired": "Enter the channel’s @username.",
+    "invalidUsername": "That doesn’t look like a username. Use 4 or more Latin letters, digits or _, starting with a letter.",
+    "badYear": "We can’t build a recap for that year.",
+    "jobNotFound": "That request is gone. Start the recap again.",
+    "channelNotFound": "There’s no channel called @{username}. Check it for typos.",
+    "notAChannel": "@{username} is a group, bot or person, not a channel.",
+    "channelPrivate": "@{username} is private. Recaps only work for public channels.",
+    "tooFewPosts": "@{username} has fewer than {min} posts in {year}, which isn’t enough for a recap.",
+    "timeout": "This took more than 5 minutes, so we stopped it. Try again later.",
+    "telegramBusy": "Telegram asked us to pause for {minutes} min. Try again later.",
+    "notConfigured": "Telegram access isn’t set up on the server yet.",
+    "internal": "Something broke on our side. Try again in a minute.",
+    "network": "Can’t reach the server. Check your connection and try again.",
+    "rateLimited": "Too many new recaps: the limit is {limit} per hour. Try again in {minutes} min.",
+    "channelBlocked": "The recap for @{username} isn’t available."
+  },
+  "how": {
+    "title": "How it works",
+    "oneTitle": "Enter a username",
+    "oneText": "Either @channel or a t.me/channel link works. The channel has to be public.",
+    "twoTitle": "We read a year of posts",
+    "twoText": "It usually takes a minute or two. Big channels take longer.",
+    "threeTitle": "You get recap cards",
+    "threeText": "Download them, share them, or send your subscribers the link."
+  },
+  "inside": {
+    "title": "Your year on cards",
+    "example": "Cards you can download or send right away. The channel and numbers here are made up."
+  },
+  "media": {
+    "text": "This post needed no words",
+    "photo": "📷 Photo, no words",
+    "video": "🎬 Video, no words",
+    "gif": "🎬 GIF, no words",
+    "audio": "🎧 Audio",
+    "voice": "🎤 Voice message",
+    "file": "📎 File",
+    "poll": "📊 Poll",
+    "sticker": "✨ Sticker",
+    "story": "📱 Story",
+    "giveaway": "🎁 Giveaway",
+    "location": "📍 Location",
+    "contact": "👤 Contact",
+    "paid": "⭐ Paid post",
+    "invoice": "💳 Invoice",
+    "game": "🎮 Game",
+    "dice": "🎲 Dice roll",
+    "todo": "✅ To-do list",
+    "other": "This post needed no words"
+  },
+  "top": {
+    "widget": "Post by @{username} on Telegram",
+    "title": "Posts of the year",
+    "byViews": "Most viewed",
+    "byReactions": "Most reactions",
+    "byForwards": "Most forwarded",
+    "byReplies": "Most comments",
+    "open": "Open in Telegram"
+  },
+  "recap": {
+    "year": "{year} in review",
+    "subscribers": "Subscribers: {count}",
+    "another": "Try another channel",
+    "aiNote": "AI worked out the topics from the text of the posts, and it can be wrong. The admin type is a joke."
+  },
+  "faq": {
+    "title": "Questions",
+    "loginQ": "Do I need to log in to Telegram?",
+    "loginA": "No. We only read what everyone can already see in a public channel.",
+    "privateQ": "Can I get a recap of a private channel?",
+    "privateA": "No, only public channels with a @username. The channel also needs at least 10 posts in the year.",
+    "storeQ": "What do you store?",
+    "storeA": "The totals and short excerpts of the top posts, up to 200 characters. Full texts aren’t kept after counting. Anyone with the link can see a recap, and the channel appears in the channel list. To work out the topics and the admin type, we send excerpts of up to 300 posts to DeepSeek.",
+    "yearQ": "Which year will the recap cover?",
+    "yearA": "Through January 31 it’s last year, after that it’s the current one.",
+    "removeQ": "How do I remove my channel from the site?",
+    "removeA": "Write to us and we’ll delete the recap and stop building new ones.",
+    "removeLink": "Project channel"
+  },
+  "footer": {
+    "updates": "Project news on Telegram",
+    "github": "Code on GitHub"
+  },
+  "crash": {
+    "title": "Something broke on our side",
+    "text": "The page didn’t open. Try again in a minute.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "This page doesn’t exist",
+    "text": "Maybe nobody has built a recap for this channel yet. You can do it now.",
+    "home": "Go to the home page"
+  },
+  "months": {
+    "1": "January",
+    "2": "February",
+    "3": "March",
+    "4": "April",
+    "5": "May",
+    "6": "June",
+    "7": "July",
+    "8": "August",
+    "9": "September",
+    "10": "October",
+    "11": "November",
+    "12": "December"
+  },
+  "monthsShort": {
+    "1": "Jan",
+    "2": "Feb",
+    "3": "Mar",
+    "4": "Apr",
+    "5": "May",
+    "6": "Jun",
+    "7": "Jul",
+    "8": "Aug",
+    "9": "Sep",
+    "10": "Oct",
+    "11": "Nov",
+    "12": "Dec"
+  },
+  "cards": {
+    "coverLabel": "Year in review",
+    "viewsLabel": "Views this year",
+    "posts": "Posts",
+    "avgViews": "Average per post",
+    "reactionLabel": "Favourite reaction",
+    "postLabel": "Most viewed post",
+    "postViews": "Views: {count}",
+    "monthLabel": "Busiest month",
+    "monthPosts": "Posts: {count}",
+    "streakLabel": "Days in a row with posts",
+    "summaryLabel": "The year in numbers",
+    "views": "Views",
+    "streak": "Days in a row",
+    "month": "Busiest month",
+    "topicsLabel": "What it was about",
+    "personaLabel": "What kind of admin you are",
+    "topicsNote": "Based on posts with text: {count} of {total}"
+  },
+  "deck": {
+    "pause": "Pause slides",
+    "play": "Play slides",
+    "label": "Recap cards",
+    "preparing": "Getting your cards ready…",
+    "prev": "Previous card",
+    "next": "Next card",
+    "goTo": "Card {n} of {total}",
+    "share": "Share",
+    "download": "Download PNG",
+    "copied": "Link copied",
+    "failed": "We couldn’t prepare the card. Try again.",
+    "expand": "Full screen",
+    "close": "Close",
+    "toStats": "To the stats"
+  },
+  "channels": {
+    "found": "Channels found: {count}",
+    "title": "Channels with a recap",
+    "count": "Channels so far: {count}",
+    "search": "Name or @username",
+    "empty": "No recap for “{q}” yet",
+    "emptyText": "Be the first to build it. It takes a minute or two.",
+    "none": "Nothing here yet",
+    "noneText": "Every channel with a recap will show up here.",
+    "build": "Build recap",
+    "more": "Show more",
+    "posts": "Posts: {count}",
+    "views": "Views: {count}"
+  },
+  "types": {
+    "clown": {
+      "names": "Clown|Jester",
+      "line": "The kind of admins whose subscribers left {count} 🤡. Let’s hope it’s love."
+    },
+    "ragebaiter": {
+      "names": "Rage Baiter",
+      "line": "The kind of admins whose posts always start an argument: lots of comments, 👎 and 💩."
+    },
+    "aunt": {
+      "names": "Facebook Aunt",
+      "line": "The kind of admins who never forget to greet you: good morning, happy holiday, happy Friday 🌹"
+    },
+    "grandpa": {
+      "names": "Caps Lock Grandpa|Unhinged Grandpa",
+      "line": "The kind of admins who write in CAPS and never spare exclamation marks!!! So that everyone hears."
+    },
+    "alt": {
+      "names": "Alt Girl",
+      "line": "The kind of admins who post a photo and a few lowercase words. Work out the rest yourself 🖤"
+    },
+    "bench": {
+      "names": "Granny on the Bench",
+      "line": "The kind of admins who follow everyone else’s drama: who’s beefing with whom and who’s talking crap."
+    },
+    "skuf": {
+      "names": "Skuf|Couch Dad",
+      "line": "The kind of admins who write about beer, football, tank games, the garage and how it used to be better."
+    },
+    "schoolkid": {
+      "names": "Schoolkid|Baby|Zoomer",
+      "line": "The kind of admins who post a lot in summer and almost vanish in September. The holidays are over."
+    },
+    "boomer": {
+      "names": "Boomer|Old School",
+      "line": "The kind of admins who write as if it were still 2013)))"
+    },
+    "stuffy": {
+      "names": "Hot Air|Wall of Text",
+      "line": "The kind of admins who can’t keep it short. Characters in an average post: {count}. Only the toughest read to the end."
+    },
+    "memelord": {
+      "names": "Memelord|Meme Dump",
+      "line": "The kind of admins who love memes and post them all the time. A day without a meme doesn’t count."
+    },
+    "nerd": {
+      "names": "No-Lifer|Nerd",
+      "line": "The kind of admins who know their subject and explain it in detail. Even if nobody asked."
+    },
+    "office": {
+      "names": "Office Plankton|Clerk",
+      "line": "The kind of admins who post on weekdays. Evenings and weekends are almost silent."
+    },
+    "sigma": {
+      "names": "Sigma|Gigachad",
+      "line": "The kind of admins who write rarely, yet an average post gets at least as many views as the channel has subscribers."
+    },
+    "hype": {
+      "names": "I Am Hype|Mr Popular",
+      "line": "The kind of admins whose posts travel far beyond the channel. Most forwards for a single post: {count}."
+    },
+    "flooder": {
+      "names": "Flooder|Spammer",
+      "line": "The kind of admins who never stop posting. Average posts per day: {count}. Better mute the notifications."
+    },
+    "normis": {
+      "names": "Normie|Sane One",
+      "line": "The kind of admins who keep everything in balance: posts, memes and text. Just a normal channel."
+    }
+  }
+}
