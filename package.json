@@ -22,7 +22,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json && pnpm -r --parallel run typecheck"
   },
   "dependencies": {
-    "@prisma/client": "^6.19.3"
+    "@prisma/client": "^7.10.1"
   },
   "devDependencies": {
     "@fxhxyz/prettier-config": "^2.1.10",

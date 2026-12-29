@@ -8,7 +8,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@prisma/client": "^6.19.3",
+    "@prisma/client": "^7.10.1",
     "@recap/shared": "workspace:*",
     "big-integer": "^1.6.52",
     "openai": "^7.82.1",
