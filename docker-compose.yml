@@ -1,0 +1,59 @@
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 10m
+    max-file: "3"
+
+services:
+  db:
+    image: tg-recap-worker
+    build:
+      context: .
+      target: worker
+    user: root
+    command: ["sh", "-c", "pnpm exec prisma db push --skip-generate && chown -R node:node data"]
+    environment:
+      DATABASE_URL: file:../data/recap.db
+    volumes:
+      - ./data:/app/data
+
+  worker:
+    image: tg-recap-worker
+    build:
+      context: .
+      target: worker
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      db:
+        condition: service_completed_successfully
+    env_file: .env
+    environment:
+      DATABASE_URL: file:../data/recap.db
+      MEDIA_DIR: ./data/media
+    volumes:
+      - ./data:/app/data
+
+  web:
+    image: tg-recap-web
+    build:
+      context: .
+      target: web
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      db:
+        condition: service_completed_successfully
+    ports: ["127.0.0.1:${WEB_PORT:-3100}:3100"]
+    environment:
+      DATABASE_URL: file:../data/recap.db
+      MEDIA_DIR: ./data/media
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      RECAP_TTL_HOURS: ${RECAP_TTL_HOURS:-24}
+      RECAP_LIMIT_PER_HOUR: ${RECAP_LIMIT_PER_HOUR:-5}
+      RECAP_TZ: ${RECAP_TZ:-Europe/Kyiv}
+      SITE_URL: ${SITE_URL:-http://localhost:3100}
+      SITE_GITHUB_URL: ${SITE_GITHUB_URL:-}
+      SITE_CHANNEL_URL: ${SITE_CHANNEL_URL:-}
+    volumes:
+      - ./data:/app/data
