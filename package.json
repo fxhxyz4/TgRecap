@@ -1,0 +1,39 @@
+{
+  "name": "TgRecap",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm --filter @recap/web run build",
+    "db:push": "mkdir -p data && prisma db push",
+    "postinstall": "prisma generate",
+    "tg:login": "tsx scripts/login.ts",
+    "recap:cli": "tsx apps/worker/src/cli.ts",
+    "recap:delete": "tsx apps/worker/src/remove-cli.ts delete",
+    "recap:unblock": "tsx apps/worker/src/remove-cli.ts unblock",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit -p tsconfig.json && pnpm -r --parallel run typecheck"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3"
+  },
+  "devDependencies": {
+    "@fxhxyz/prettier-config": "^2.1.10",
+    "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+    "@types/node": "^22.20.8",
+    "prettier": "^3.10.3",
+    "prettier-plugin-multiline-arrays": "^4.1.11",
+    "prisma": "^6.19.3",
+    "teleproto": "^1.237.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
