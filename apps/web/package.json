@@ -26,7 +26,7 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "prisma": "^6.19.3",
+    "prisma": "^8.0.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   }
