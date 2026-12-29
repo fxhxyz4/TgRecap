@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Job {
+  id        String   @id @default(cuid())
+  kind      String   @default("recap")
+  username  String
+  year      Int
+  status    String   @default("queued")
+  progress  Int      @default(0)
+  step      String?
+  error     String?
+  startedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model Recap {
+  id           String   @id @default(cuid())
+  username     String
+  year         Int
+  channelTitle String
+  channelPhoto String?
+  subscribers  Int?
+  data         String
+  createdAt    DateTime @default(now())
+  lastViewedAt DateTime @default(now())
+  media        Media[]
+
+  @@unique([username, year])
+}
+
+model Media {
+  id        String   @id @default(cuid())
+  recapId   String
+  recap     Recap    @relation(fields: [recapId], references: [id], onDelete: Cascade)
+  postId    Int
+  kind      String
+  path      String
+  bytes     Int
+  createdAt DateTime @default(now())
+
+  @@unique([recapId, postId])
+}
+
+model Block {
+  username  String   @id
+  createdAt DateTime @default(now())
+}
