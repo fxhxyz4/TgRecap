@@ -1,11 +1,13 @@
-# TgRecap
-
+<div align="center">
+<h1>TgRecap</h1>
+  
 [![CI](https://github.com/fxhxyz4/TgRecap/actions/workflows/ci.yml/badge.svg)](https://github.com/fxhxyz4/TgRecap/actions/workflows/ci.yml)
 ![Node](https://img.shields.io/badge/node-22-5FA04E?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-strict-3178C6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-compose-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/github/license/fxhxyz4/TgRecap)
+</div>
 
 _Year in review for public Telegram channels. Enter a `@username` and get a set of story cards: views, favourite reactions, the most popular post, the longest streak, what the channel was about, and what kind of admin runs it, from Flooder to Gigachad._
 
