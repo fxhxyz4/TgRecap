@@ -1,0 +1,26 @@
+{
+  "name": "@recap/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "@recap/shared": "workspace:*",
+    "big-integer": "^1.6.52",
+    "openai": "^7.82.1",
+    "p-queue": "^10.0.0",
+    "pino": "^10.4.0",
+    "sharp": "^0.35.6",
+    "teleproto": "^1.237.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "prisma": "^6.19.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
